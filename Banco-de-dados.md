@@ -37,7 +37,7 @@ Nesta URL, são mantidos os minitestes, que consistem em perguntas e suas respos
 	{
 		"-NZTNtjTAZUy0VMJrwvz" {
                     {
-			"pergunta": "O que é uma variável, no contexto de uma linguagem de programação?",
+                        "pergunta": "O que é uma variável, no contexto de uma linguagem de programação?",
                         "teste": "T1",
                         "resposta":
                           { "A" : "Uma função." },
