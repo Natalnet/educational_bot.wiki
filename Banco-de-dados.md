@@ -8,7 +8,7 @@ o Firebase Realtime Database é um banco de dados em tempo real baseado em nuvem
 
 ## Alunos
 
-Esta URL é responsável por armazenar os dados dos alunos. Os dados incluem informações como o nome do aluno, seu ID único, a turma a que pertence, os resultados dos minitestes que ele realizou, o número de matrícula e sua frequência nas aulas. Essa URL provavelmente é usada para rastrear o desempenho acadêmico e a participação dos alunos nas atividades escolares.
+É responsável por armazenar os dados dos alunos. Os dados incluem informações como o nome do aluno, seu ID único, a turma a que pertence, os resultados dos minitestes que ele realizou, o número de matrícula e sua frequência nas aulas, é usada para rastrear o desempenho acadêmico e a participação dos alunos durante as atividades.
   * ```
     {URL_FB}/alunos
     ```
@@ -31,7 +31,7 @@ Esta URL é responsável por armazenar os dados dos alunos. Os dados incluem inf
     ```
 ## Miniteste
 
-Nesta URL, são mantidos os minitestes, que consistem em perguntas e suas respostas associadas. Cada pergunta possui várias opções de resposta (A, B, C e D), e as respostas corretas estão definidas entre essas opções. Isso indica que essa URL é usada para armazenar o conteúdo dos minitestes, que podem ser usados ​​para avaliar o conhecimento dos alunos em um formato de teste breve.
+Os minitestes consistem em perguntas e suas respostas associadas, cada pergunta possui opções de resposta sendo elas (A, B, C e D), e as respostas corretas estão definidas entre essas opções. Sendo usado para armazenar o conteúdo dos minitestes, que podem ser usados ​​para avaliar o conhecimento dos alunos em um formato de teste breve.
   * ```
     {URL_FB}/minitestes
     ```
@@ -55,7 +55,7 @@ Nesta URL, são mantidos os minitestes, que consistem em perguntas e suas respos
     ```
 ## Perguntas
 
-Nesta URL, são armazenadas perguntas juntamente com suas respostas associadas. Essas perguntas e respostas podem ser usadas como entrada para um motor de processamento de linguagem natural. Isso sugere que essa URL é usada para alimentar um sistema de IA que é capaz de processar as perguntas feitas em linguagem natural e fornecer respostas relevantes com base nas informações contidas aqui.
+São armazenadas perguntas juntamente com suas respostas associadas, essas perguntas e respostas são usadas como entrada para um motor de processamento de linguagem natural(NLP). Utilizado para alimentar um sistema de IA que é capaz de processar as perguntas feitas em linguagem natural e fornecer respostas relevantes com base nas informações contidas aqui.
   * ```
     {URL_FB}/perguntas
     ```
