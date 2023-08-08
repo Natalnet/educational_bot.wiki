@@ -15,7 +15,7 @@ Esta URL é responsável por armazenar os dados dos alunos. Os dados incluem inf
 **Representação alunos Json.** 
  * ```
 	{
-		"-NZTNtjTAZUy0VMJrwvz" {
+		"-NZTNtjTBZUz0VMJrwvz" {
                      {
 			"nome": "Augusto dos Santos",
                         "matricula": 20230076970,
@@ -31,13 +31,12 @@ Esta URL é responsável por armazenar os dados dos alunos. Os dados incluem inf
   * ```
     {URL_FB}/minitestes
     ```
-
-***
 Nesta URL, são mantidos os minitestes, que consistem em perguntas e suas respostas associadas. Cada pergunta possui várias opções de resposta (A, B, C e D), e as respostas corretas estão definidas entre essas opções. Isso indica que essa URL é usada para armazenar o conteúdo dos minitestes, que podem ser usados ​​para avaliar o conhecimento dos alunos em um formato de teste breve.
+
 **Representação miniteste Json.** 
  * ```
 	{
-		"-NZTNtjTAZUy0VMJrwvz" {
+		"-NZTNtjTBZUz0VMJrwvz" {
                     {
                         "pergunta": "O que é uma variável, no contexto de uma linguagem de programação?",
                         "teste": "T1",
@@ -51,15 +50,62 @@ Nesta URL, são mantidos os minitestes, que consistem em perguntas e suas respos
                } 
 	}
     ```
+## Perguntas
   * ```
     {URL_FB}/perguntas
     ```
+Nesta URL, são armazenadas perguntas juntamente com suas respostas associadas. Essas perguntas e respostas podem ser usadas como entrada para um motor de processamento de linguagem natural. Isso sugere que essa URL é usada para alimentar um sistema de IA que é capaz de processar as perguntas feitas em linguagem natural e fornecer respostas relevantes com base nas informações contidas aqui.
+
+**Representação perguntas Json.** 
+ * ```
+	{
+		"-NZTNtjTBZUz0VMJrwvz" {
+                    {
+                        "pergunta": "como criar uma árvore de decisão?",
+                        "resposta": "Este vídeo apresenta uma explicação sobre exercícios com IFs para implementar
+                                     uma árvore de decisão. Ver vídeo https://www.youtube.com/watch?v=XNI4ct1W73o"
+                     }
+               } 
+	}
+    ```
+## Logs
   * ```
     {URL_FB}/logs
     ```
+Os logs das perguntas não respondidas corretamente são mantidos nessa URL. Isso significa que, quando as perguntas feitas aos sistemas não recebem respostas corretas ou adequadas, essas interações são registradas como logs nesta URL. Isso pode ajudar a identificar padrões de erro ou áreas de melhoria no sistema.
+
+**Representação logs Json.** 
+ * ```
+	{
+		"-NZTNtjTBZUz0VMJrwvz" {
+                    {
+                        "pergunta": "Horário de atendimento do professor?",
+                     }
+               } 
+	}
+    ```
+
+## Turmas consolidadas
   * ```
     {URL_FB}/consolidads
     ```
+Armazena informações sobre as turmas existentes no sistema, contém detalhes sobre cada turma, como identificação da turma, lista de alunos inscritos e outros dados relevantes relacionados à gestão e organização.
+
+## Permissão
   * ```
     {URL_FB}/permissão
+    ```
+São mantidos os registros dos usuários que têm permissão de acesso ao banco de dados e aos comandos do Monitor Bot. Isso indica que é utilizado para controlar e gerenciar as autorizações de acesso à plataforma ou sistema, garantindo que apenas os usuários autorizados tenham permissão para executar ações específicas.
+
+**Representação permissão Json.** 
+ * ```
+	{
+		"-NZTNtjTBZUz0VMJrwvz" {
+                    {
+                        "cargo": "Professor",
+                        "id": "446132132164",
+                        "nome": "Orivaldo Santana"
+                     }
+               } 
+	}
     ```
