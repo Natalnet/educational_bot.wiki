@@ -16,14 +16,14 @@ Esta URL é responsável por armazenar os dados dos alunos. Os dados incluem inf
  * ```
 	{
 		"-NZTNtjTAZUy0VMJrwvz" {
-                {
+                      {
 			"nome": "Augusto dos Santos",
 			"matricula": 20230076970,
 			"id": "0649804861",
 			"turma": "02A",
 			"frequencia":
 		   	   { "data" : "1" }
-		  }
+		      }
                 }
 	}
     ```
@@ -36,15 +36,16 @@ Nesta URL, são mantidos os minitestes, que consistem em perguntas e suas respos
  * ```
 	{
 		"-NZTNtjTAZUy0VMJrwvz" {
-                {
+                    {
 			"pergunta": "O que é uma variável, no contexto de uma linguagem de programação?",
                         "teste": "T1",
 			"resposta":
-			   { "A" : "Uma função." }
-		   	   { "B" : "B)Um contador." }
-                           { "B" : "C)Uma pessoa que varia (inconstante)." }
-                           { "B" : "D)Um espaço de memória para armazenar um determinado tipo de dado." }
-		   }
+			  { "A" : "Uma função." },
+		   	  { "B" : "B)Um contador."},
+                          { "B" : "C)Uma pessoa que varia (inconstante)."},
+                          { "B" : "D)Um espaço de memória para armazenar um determinado tipo de dado."}
+		   
+                     }
                } 
 	}
     ```
