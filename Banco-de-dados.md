@@ -16,13 +16,13 @@ Esta URL é responsável por armazenar os dados dos alunos. Os dados incluem inf
  * ```
 	{
 		"-NZTNtjTAZUy0VMJrwvz" {
-                      {
+                     {
 			"nome": "Augusto dos Santos",
-			"matricula": 20230076970,
-			"id": "0649804861",
-			"turma": "02A",
-			"frequencia":
-		   	   { "data" : "1" }
+                        "matricula": 20230076970,
+                        "id": "0649804861",
+                        "turma": "02A",
+                        "frequencia":
+                          { "data" : "1" }
 		      }
                 }
 	}
@@ -31,6 +31,8 @@ Esta URL é responsável por armazenar os dados dos alunos. Os dados incluem inf
   * ```
     {URL_FB}/minitestes
     ```
+
+***
 Nesta URL, são mantidos os minitestes, que consistem em perguntas e suas respostas associadas. Cada pergunta possui várias opções de resposta (A, B, C e D), e as respostas corretas estão definidas entre essas opções. Isso indica que essa URL é usada para armazenar o conteúdo dos minitestes, que podem ser usados ​​para avaliar o conhecimento dos alunos em um formato de teste breve.
 **Representação miniteste Json.** 
  * ```
