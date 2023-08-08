@@ -1,3 +1,5 @@
+O Docker é uma plataforma de código aberto que permite a criação, o envio e a execução de aplicativos em contêineres. Um contêiner é uma unidade leve e portátil que encapsula o código, suas dependências e as configurações necessárias para executar um aplicativo. A função principal do Docker é facilitar a criação, distribuição e execução consistente de aplicativos em diferentes ambientes, desde o desenvolvimento até a produção.
+
 # Realizando a implantação da API do Monitor Bot!
 
 Criando um contêiner usando Docker:
