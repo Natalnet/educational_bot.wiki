@@ -1,10 +1,13 @@
 Arquitetura do Projeto.
 
-# Ferramentas
+# **Ferramentas**
 
-* API
+* **API**
+
   * FastAPI - https://fastapi.tiangolo.com
 
-* Monitor Bot
+* **Monitor Bot**
+
   * Discord.py - https://discordpy.readthedocs.io/en/stable/
+
   * NLTK - https://www.nltk.org
