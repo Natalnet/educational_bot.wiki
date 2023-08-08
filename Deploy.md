@@ -1,6 +1,4 @@
-# Passo 1
-
-## Realizando a implantação da APi do bot!
+# Realizando a implantação da APi do bot!
 
 Criando um contêiner usando Docker:
 ```
