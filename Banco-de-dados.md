@@ -5,6 +5,8 @@ o Firebase Realtime Database é um banco de dados em tempo real baseado em nuvem
     {URL}rtdb.firebaseio.com
     ```
 # Coleções de Documentos
+
+## Alunos
   * ```
     {URL_FB}/alunos
     ```
@@ -12,16 +14,16 @@ Esta URL é responsável por armazenar os dados dos alunos. Os dados incluem inf
 
 **Representação Json.** 
  * ```
-    [
-	{
+  [
+	  {
 		"nome": "Augusto dos Santos",
 		"matricula": "20230076970",
 		"id": 0649804861,
 		"turma": 02A,
 		"frequencia":
                   { "data" : "1" }
-      }
-    ]
+          }
+ ]
     ```
 
   * ```
