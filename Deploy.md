@@ -8,7 +8,7 @@ Para executar o contêiner:
 ```
 $ docker run -p 8000:8000 apibot-monitor:tag
 ```
-Exemplo de comandos resumidos para realizar deploy de uma nova versão:
+Exemplo do Dockerfile para o projeto:
 ```
 #It instructs Docker Engine to use official python:3.10 as the base image
 FROM python:3.10
