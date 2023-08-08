@@ -7,31 +7,34 @@ o Firebase Realtime Database é um banco de dados em tempo real baseado em nuvem
 # Coleções de Documentos
 
 ## Alunos
+
+Esta URL é responsável por armazenar os dados dos alunos. Os dados incluem informações como o nome do aluno, seu ID único, a turma a que pertence, os resultados dos minitestes que ele realizou, o número de matrícula e sua frequência nas aulas. Essa URL provavelmente é usada para rastrear o desempenho acadêmico e a participação dos alunos nas atividades escolares.
   * ```
     {URL_FB}/alunos
     ```
-Esta URL é responsável por armazenar os dados dos alunos. Os dados incluem informações como o nome do aluno, seu ID único, a turma a que pertence, os resultados dos minitestes que ele realizou, o número de matrícula e sua frequência nas aulas. Essa URL provavelmente é usada para rastrear o desempenho acadêmico e a participação dos alunos nas atividades escolares.
 
 **Representação alunos Json.** 
  * ```
 	{
 		"-NZTNtjTBZUz0VMJrwvz" {
-                     {
-			"nome": "Augusto dos Santos",
+                    {
+                        "nome": "Augusto dos Santos",
                         "matricula": 20230076970,
                         "id": "0649804861",
                         "turma": "02A",
                         "frequencia":
                           { "data" : "1" }
-		      }
-                }
+ 
+                     }
+               } 
 	}
     ```
 ## Miniteste
+
+Nesta URL, são mantidos os minitestes, que consistem em perguntas e suas respostas associadas. Cada pergunta possui várias opções de resposta (A, B, C e D), e as respostas corretas estão definidas entre essas opções. Isso indica que essa URL é usada para armazenar o conteúdo dos minitestes, que podem ser usados ​​para avaliar o conhecimento dos alunos em um formato de teste breve.
   * ```
     {URL_FB}/minitestes
     ```
-Nesta URL, são mantidos os minitestes, que consistem em perguntas e suas respostas associadas. Cada pergunta possui várias opções de resposta (A, B, C e D), e as respostas corretas estão definidas entre essas opções. Isso indica que essa URL é usada para armazenar o conteúdo dos minitestes, que podem ser usados ​​para avaliar o conhecimento dos alunos em um formato de teste breve.
 
 **Representação miniteste Json.** 
  * ```
@@ -51,10 +54,11 @@ Nesta URL, são mantidos os minitestes, que consistem em perguntas e suas respos
 	}
     ```
 ## Perguntas
+
+Nesta URL, são armazenadas perguntas juntamente com suas respostas associadas. Essas perguntas e respostas podem ser usadas como entrada para um motor de processamento de linguagem natural. Isso sugere que essa URL é usada para alimentar um sistema de IA que é capaz de processar as perguntas feitas em linguagem natural e fornecer respostas relevantes com base nas informações contidas aqui.
   * ```
     {URL_FB}/perguntas
     ```
-Nesta URL, são armazenadas perguntas juntamente com suas respostas associadas. Essas perguntas e respostas podem ser usadas como entrada para um motor de processamento de linguagem natural. Isso sugere que essa URL é usada para alimentar um sistema de IA que é capaz de processar as perguntas feitas em linguagem natural e fornecer respostas relevantes com base nas informações contidas aqui.
 
 **Representação perguntas Json.** 
  * ```
@@ -69,10 +73,11 @@ Nesta URL, são armazenadas perguntas juntamente com suas respostas associadas. 
 	}
     ```
 ## Logs
+
+Os logs das perguntas não respondidas corretamente são mantidos nessa URL. Isso significa que, quando as perguntas feitas aos sistemas não recebem respostas corretas ou adequadas, essas interações são registradas como logs nesta URL. Isso pode ajudar a identificar padrões de erro ou áreas de melhoria no sistema.
   * ```
     {URL_FB}/logs
     ```
-Os logs das perguntas não respondidas corretamente são mantidos nessa URL. Isso significa que, quando as perguntas feitas aos sistemas não recebem respostas corretas ou adequadas, essas interações são registradas como logs nesta URL. Isso pode ajudar a identificar padrões de erro ou áreas de melhoria no sistema.
 
 **Representação logs Json.** 
  * ```
@@ -86,16 +91,18 @@ Os logs das perguntas não respondidas corretamente são mantidos nessa URL. Iss
     ```
 
 ## Turmas consolidadas
+
+Armazena informações sobre as turmas existentes no sistema, contém detalhes sobre cada turma, como identificação da turma, lista de alunos inscritos e outros dados relevantes relacionados à gestão e organização.
   * ```
     {URL_FB}/consolidads
     ```
-Armazena informações sobre as turmas existentes no sistema, contém detalhes sobre cada turma, como identificação da turma, lista de alunos inscritos e outros dados relevantes relacionados à gestão e organização.
 
 ## Permissão
+
+São mantidos os registros dos usuários que têm permissão de acesso ao banco de dados e aos comandos do Monitor Bot. Isso indica que é utilizado para controlar e gerenciar as autorizações de acesso à plataforma ou sistema, garantindo que apenas os usuários autorizados tenham permissão para executar ações específicas.
   * ```
     {URL_FB}/permissão
     ```
-São mantidos os registros dos usuários que têm permissão de acesso ao banco de dados e aos comandos do Monitor Bot. Isso indica que é utilizado para controlar e gerenciar as autorizações de acesso à plataforma ou sistema, garantindo que apenas os usuários autorizados tenham permissão para executar ações específicas.
 
 **Representação permissão Json.** 
  * ```
