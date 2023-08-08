@@ -2,15 +2,15 @@ O Docker é uma plataforma de código aberto que permite a criação, o envio e 
 
 # Realizando a implantação da API do Monitor Bot!
 
-Criando um contêiner usando Docker:
+**Criando um contêiner usando Docker:**
 ```
 $ docker build -t apibot-monitor:tag . 
 ```
-Para executar o contêiner:
+**Para executar o contêiner:**
 ```
 $ docker run -p 8000:8000 apibot-monitor:tag
 ```
-Exemplo do Dockerfile para o projeto:
+**Exemplo do Dockerfile para o projeto:**
 ```
 #It instructs Docker Engine to use official python:3.10 as the base image
 FROM python:3.10
