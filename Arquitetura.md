@@ -12,6 +12,7 @@ Um gerenciador de tarefas supervisiona operações em andamento, como pesquisas 
 
   * FastAPI - https://fastapi.tiangolo.com
 
+
 * **Monitor Bot**
 
   * Discord.py - https://discordpy.readthedocs.io/en/stable/
