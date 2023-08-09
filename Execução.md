@@ -5,7 +5,9 @@ O processo de execução do Monitor Bot via SSH envolve uma série de etapas que
 Primeiro, é necessário acessar o servidor onde o DiscordBot está hospedado via SSH. Use o seguinte comando, substituindo seu_usuario pelo nome de usuário 
 correto e seu_servidor pelo endereço IP ou nome de domínio do servidor:
 
-* ```ssh seu_usuario@seu_servidor```
+* ```
+ssh seu_usuario@seu_servidor
+```
 
 Você pode ser solicitado a inserir a senha do usuário para se autenticar no servidor.
 
