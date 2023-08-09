@@ -15,13 +15,17 @@ Você pode ser solicitado a inserir a senha do usuário para se autenticar no se
 
 Após acessar o servidor via SSH, navegue até o diretório onde o DiscordBot está localizado. Use o comando cd para se deslocar entre os diretórios. Por exemplo, se o DiscordBot estiver localizado na pasta "DiscordBot", digite o seguinte comando:
 
-* ```cd DiscordBot```
+* ```
+   cd DiscordBot
+  ```
 
 ## **Ativar o Ambiente Virtual**
 
 É recomendável utilizar um ambiente virtual para isolar as dependências do Monitor Bot e evitar conflitos com outras bibliotecas ou projetos. Ative o ambiente virtual executando o seguinte comando:
 
-* ```source venv/bin/activate```
+* ```
+   source venv/bin/activate
+  ```
 
 Lembrando que o nome do ambiente virtual (venv no exemplo acima) pode variar dependendo das configurações do seu projeto.
 
@@ -29,7 +33,9 @@ Lembrando que o nome do ambiente virtual (venv no exemplo acima) pode variar dep
 
 Finalmente, inicie a execução do DiscordBot utilizando o Python e o arquivo main.py. Execute o seguinte comando:
 
-* ```python main.py```
+* ```
+   python main.py
+  ```
 
 O DiscordBot agora deve iniciar e começar a interagir com o servidor do Discord de acordo com a lógica implementada no arquivo main.py
 
