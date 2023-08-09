@@ -6,6 +6,8 @@ A fastapi é empregada para criar uma API web que permite o acesso ao assistente
 
 Um gerenciador de tarefas supervisiona operações em andamento, como pesquisas extensas, e módulos específicos podem ser incorporados para lidar com agendamento, informações sobre disciplinas e acompanhamento de progresso dos alunos. Essa arquitetura, adaptável às necessidades específicas, visa aprimorar a experiência dos professores ao fornecer suporte eficaz por meio de um assistente virtual versátil e interativo.
 
+![arqtetura (1)](https://github.com/Natalnet/educational_bot/assets/108233562/7bafc965-168d-4e8f-942c-4ace536f2a7e)
+
 # **Ferramentas**
 
 * **API**
